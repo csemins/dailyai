@@ -1,0 +1,3 @@
+[submodule "resources/books"]
+	path = resources/books
+	url = git@github.com:csemins/dailyai-books.git
